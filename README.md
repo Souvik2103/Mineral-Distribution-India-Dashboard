@@ -1,6 +1,6 @@
 # ⛏️ Mineral Distribution & Resource Analysis Dashboard
 
-![Dashboard Preview](Dashboard.jpg)
+![Dashboard Preview](Dashboard.png)
 
 ## 📖 Project Overview
 This project involves a comprehensive **Power BI Dashboard** designed to visualize and analyze the distribution of mineral resources across India. The report provides insights into mineral availability by state, total and remaining resource estimations, and major mining companies operating in the sector.
